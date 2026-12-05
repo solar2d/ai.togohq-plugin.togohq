@@ -3,7 +3,7 @@
 Product analytics for Solar2D games on iOS and Android, from [Togo AI](https://www.togohq.ai). A Lua
 API over the Togo iOS and Android SDKs: events, player identity, person properties and A/B
 experiments. The offline queue, sessions, consent and the app lifecycle events are handled by the
-native SDKs. Current version: 1.2.0.
+native SDKs. Current version: 1.3.0.
 
 Platforms: iOS, Android, and the macOS and Windows Simulators. In the Simulator every call does
 nothing and says so once, so the game's code runs unchanged; events are sent from a device build.
